@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T02:32:21.642Z",
+  "generated_at": "2026-11-30T07:29:38.799Z",
   "tasks": [
     {
       "id": "1220910572914546",
@@ -115,7 +115,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-11-27T22:49:50.639Z",
+      "delivered_at": null,
       "size": "Small (1-2 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220700012813915",
@@ -134,21 +134,6 @@
       "size": "Medium (2-4 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220617014456727",
-      "order": null
-    },
-    {
-      "id": "1220579681845826",
-      "name": "2026-12 BNL Cloud Expo- social Card",
-      "designer": "Denise Mayer",
-      "owner": "Adeline Jaulin",
-      "due": "2026-11-23",
-      "status": "Complete",
-      "priority": null,
-      "completed": true,
-      "delivered_at": "2026-11-27T13:33:56.659Z",
-      "size": "Small (1-2 hours)",
-      "client_link": null,
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220579681845826",
       "order": null
     },
     {
@@ -175,7 +160,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-11-27T13:35:00.753Z",
+      "delivered_at": null,
       "size": null,
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220320734536172",
@@ -205,7 +190,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-11-27T22:03:32.376Z",
+      "delivered_at": null,
       "size": "Small (1-2 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220184041311874",
