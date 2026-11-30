@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:29:38.799Z",
+  "generated_at": "2026-11-30T20:29:13.939Z",
   "tasks": [
     {
       "id": "1220910572914546",
@@ -37,7 +37,7 @@
       "designer": "Juliana Dimon",
       "owner": null,
       "due": "2026-11-30",
-      "status": "To-do",
+      "status": "Internal review",
       "priority": null,
       "completed": false,
       "delivered_at": null,
@@ -52,10 +52,10 @@
       "designer": "Juliana Dimon",
       "owner": "Ashley Eining",
       "due": "2026-11-25",
-      "status": "In progress",
+      "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": null,
+      "delivered_at": "2026-11-30T16:19:57.878Z",
       "size": "Small (1-2 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220752243862219",
