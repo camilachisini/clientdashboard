@@ -78,12 +78,12 @@ const windowDates = () => workingDays(5);
 
 // Scheduling rules
 // 1. Only work delivered today stays on today (faded); earlier deliveries drop off.
-//    A task moved to delivered today whose Client Due Date was before today is not shown:
+//    A task moved to delivered today whose due date was before today is not shown:
 //    it was most likely delivered earlier and the status just wasn't updated.
-// 2. Overdue work (Client Due Date before today) goes first, oldest due date first.
+// 2. Overdue work (due date before today) goes first, oldest due date first.
 // 3. Then work already started: Internal review, then In progress.
-// 4. Then everything else by Client Due Date (earliest first); tasks due far ahead fill free slots;
-//    tasks with no Client Due Date fill whatever is left.
+// 4. Then everything else by due date (earliest first); tasks due far ahead fill free slots;
+//    tasks with no due date fill whatever is left.
 // Work is poured into 8-slot days from today on, splitting across days when needed, so slots never sit empty.
 // A piece that lands after its due date is an overage: it blocks the next free slots and is flagged
 // to confirm the new date with the client.

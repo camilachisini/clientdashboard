@@ -29,8 +29,8 @@ const tasks = raw.map((t) => ({
   name: String(t.name || '').trim(),
   designer: t.assignee && t.assignee.name ? t.assignee.name : 'Unassigned',
   owner: cf(t, 'Client task owner'),
-  // Always the Client Due Date; the internal due date only if the client date is empty.
-  due: day(cf(t, 'Client Due Date')) || t.due_on,
+  // The Asana due date is the client's due date (no separate internal date anymore).
+  due: day(t.due_on),
   status: cf(t, 'Status') || 'No status',
   priority: (t.custom_fields || []).filter((x) => x.name === 'Priority' && x.display_value).map((x) => x.display_value)[0] || null,
   completed: !!t.completed,

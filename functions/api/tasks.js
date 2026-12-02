@@ -37,13 +37,12 @@ export async function onRequest({ request, env, waitUntil }) {
         generated_at: new Date().toISOString(),
         tasks: tasks.map((t) => {
           const order = (t.custom_fields || []).find((x) => x.name === 'Order');
-          const clientDue = cf(t, 'Client Due Date');
           return {
             id: String(t.gid),
             name: String(t.name || '').trim(),
             designer: t.assignee && t.assignee.name ? t.assignee.name : 'Unassigned',
             owner: cf(t, 'Client task owner'),
-            due: (clientDue ? String(clientDue).slice(0, 10) : null) || t.due_on,
+            due: t.due_on || null,
             status: cf(t, 'Status') || 'No status',
             priority: (t.custom_fields || []).filter((x) => x.name === 'Priority' && x.display_value).map((x) => x.display_value)[0] || null,
             completed: !!t.completed,
