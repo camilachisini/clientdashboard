@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:50:16.344Z",
+  "generated_at": "2026-12-04T22:56:03.473Z",
   "tasks": [
     {
       "id": "1221131876220727",
@@ -22,7 +22,7 @@
       "designer": "Juliana Dimon",
       "owner": null,
       "due": "2026-12-18",
-      "status": "To-do",
+      "status": "Internal review",
       "priority": null,
       "completed": false,
       "delivered_at": null,
@@ -32,27 +32,12 @@
       "order": null
     },
     {
-      "id": "1221049645813300",
-      "name": "URGENT: THUMBNAIL",
-      "designer": "Juliana Dimon",
-      "owner": null,
-      "due": "2026-12-01",
-      "status": "Complete",
-      "priority": "High",
-      "completed": true,
-      "delivered_at": "2026-12-02T17:56:11.323Z",
-      "size": "Small (1-2 hours)",
-      "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221049545706593",
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221049645813300",
-      "order": null
-    },
-    {
       "id": "1220910572914546",
       "name": "2027-01 NSPCC WhiteHat Ball - chocolate bar screen announcement",
       "designer": "Juliana Dimon",
       "owner": null,
       "due": "2026-12-04",
-      "status": "In progress",
+      "status": "Internal review",
       "priority": null,
       "completed": false,
       "delivered_at": null,
@@ -77,36 +62,6 @@
       "order": null
     },
     {
-      "id": "1220834031265105",
-      "name": "Webinar Key Art/Thumbnail: Agent Kill Switch",
-      "designer": "Juliana Dimon",
-      "owner": null,
-      "due": "2026-11-30",
-      "status": "Complete",
-      "priority": null,
-      "completed": true,
-      "delivered_at": "2026-12-02T17:56:14.880Z",
-      "size": "Medium (2-4 hours)",
-      "client_link": null,
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220834031265105",
-      "order": null
-    },
-    {
-      "id": "1220752243862219",
-      "name": "Noma Labs Email Banner",
-      "designer": "Juliana Dimon",
-      "owner": null,
-      "due": "2026-12-02",
-      "status": "Complete",
-      "priority": null,
-      "completed": true,
-      "delivered_at": "2026-12-02T19:44:40.598Z",
-      "size": "Tiny (Less than 1 hour)",
-      "client_link": null,
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220752243862219",
-      "order": null
-    },
-    {
       "id": "1220724732231041",
       "name": "Social Gif: Name the Gnome",
       "designer": "Juliana Dimon",
@@ -115,25 +70,10 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-12-01T15:22:43.169Z",
+      "delivered_at": null,
       "size": "Medium (2-4 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220724732231041",
-      "order": null
-    },
-    {
-      "id": "1220704943640841",
-      "name": "NOMA re:Invent Social Cards",
-      "designer": "Juliana Dimon",
-      "owner": null,
-      "due": "2026-11-23",
-      "status": "Complete",
-      "priority": null,
-      "completed": true,
-      "delivered_at": "2026-12-02T17:55:36.150Z",
-      "size": "Medium (2-4 hours)",
-      "client_link": null,
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220704943640841",
       "order": null
     },
     {
@@ -205,7 +145,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-12-02T18:13:41.042Z",
+      "delivered_at": null,
       "size": "Tiny (Less than 1 hour)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220320734536172",
@@ -239,21 +179,6 @@
       "size": "Small (1-2 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220184041311874",
-      "order": null
-    },
-    {
-      "id": "1219701680275121",
-      "name": "Rebrand Email Newsletter Template",
-      "designer": "Juliana Dimon",
-      "owner": null,
-      "due": "2026-10-28",
-      "status": "Complete",
-      "priority": null,
-      "completed": true,
-      "delivered_at": "2026-12-02T22:06:44.502Z",
-      "size": null,
-      "client_link": null,
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1219701680275121",
       "order": null
     },
     {
