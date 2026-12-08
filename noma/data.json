@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-08T07:03:27.106Z",
+  "generated_at": "2026-12-08T19:28:40.387Z",
   "tasks": [
+    {
+      "id": "1221282273269362",
+      "name": "Security Wrapped Post-event Social",
+      "designer": "Juliana Dimon",
+      "owner": null,
+      "due": "2026-12-08",
+      "status": "In progress",
+      "priority": null,
+      "completed": false,
+      "delivered_at": null,
+      "size": "Medium (2-4 hours)",
+      "client_link": null,
+      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221282273269362",
+      "order": null
+    },
     {
       "id": "1221220012342662",
       "name": "Generic TOFu Social Ad Graphics",
@@ -101,7 +116,7 @@
       "priority": null,
       "completed": false,
       "delivered_at": null,
-      "size": "Medium (2-4 hours)",
+      "size": "Small (1-2 hours)",
       "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221090251114345",
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221103522572021",
       "order": null
