@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:06:32.864Z",
+  "generated_at": "2026-12-10T07:37:14.502Z",
   "tasks": [
     {
       "id": "1221355728100336",
@@ -92,21 +92,6 @@
       "order": null
     },
     {
-      "id": "1221261268239367",
-      "name": "[Duplicate] Generic V1 Graphic",
-      "designer": "Denise Mayer",
-      "owner": null,
-      "due": null,
-      "status": "Complete",
-      "priority": null,
-      "completed": true,
-      "delivered_at": "2026-12-07T22:38:04.704Z",
-      "size": null,
-      "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221242496465748",
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221261268239367",
-      "order": null
-    },
-    {
       "id": "1221261298879119",
       "name": "Generic V1 Graphic",
       "designer": "Juliana Dimon",
@@ -172,10 +157,10 @@
       "designer": "Juliana Dimon",
       "owner": null,
       "due": "2026-12-09",
-      "status": "In progress",
+      "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": null,
+      "delivered_at": "2026-12-09T22:31:57.276Z",
       "size": "Small (1-2 hours)",
       "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221090251114345",
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221103522572021",
