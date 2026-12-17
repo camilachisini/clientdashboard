@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:26:12.711Z",
+  "generated_at": "2026-12-17T20:43:26.119Z",
   "tasks": [
     {
       "id": "1221577622767951",
@@ -67,7 +67,7 @@
       "designer": "Juliana Dimon",
       "owner": null,
       "due": "2026-12-18",
-      "status": "To-do",
+      "status": "In progress",
       "priority": null,
       "completed": false,
       "delivered_at": null,
@@ -142,10 +142,10 @@
       "designer": "Juliana Dimon",
       "owner": null,
       "due": "2026-12-18",
-      "status": "Internal review",
+      "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": null,
+      "delivered_at": "2026-12-17T19:42:51.361Z",
       "size": "Medium (2-4 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220910572914546",
