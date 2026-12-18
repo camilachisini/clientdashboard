@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:56:50.987Z",
+  "generated_at": "2026-12-18T16:49:44.914Z",
   "tasks": [
     {
       "id": "1221577622767951",
@@ -56,7 +56,7 @@
       "priority": null,
       "completed": false,
       "delivered_at": null,
-      "size": "Large (4-8 hours)",
+      "size": "Medium (2-4 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221477009577201",
       "order": null
@@ -71,7 +71,7 @@
       "priority": null,
       "completed": false,
       "delivered_at": null,
-      "size": "Large (4-8 hours)",
+      "size": "Medium (2-4 hours)",
       "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221497453793549",
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221499449045097",
       "order": null
