@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:52:22.378Z",
+  "generated_at": "2026-12-19T00:05:59.257Z",
   "tasks": [
     {
       "id": "1221577622767951",
@@ -52,10 +52,10 @@
       "designer": "Juliana Dimon",
       "owner": null,
       "due": "2026-12-18",
-      "status": "Internal review",
+      "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": null,
+      "delivered_at": "2026-12-18T22:51:53.892Z",
       "size": "Medium (2-4 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221477009577201",
@@ -67,10 +67,10 @@
       "designer": "Juliana Dimon",
       "owner": null,
       "due": "2026-12-18",
-      "status": "Internal review",
+      "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": null,
+      "delivered_at": "2026-12-18T22:51:52.173Z",
       "size": "Medium (2-4 hours)",
       "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221497453793549",
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221499449045097",
@@ -109,7 +109,7 @@
     {
       "id": "1221256515790015",
       "name": "2027-03 APJ Gartner Sydney",
-      "designer": "Juliana Dimon",
+      "designer": "Marcelo Miguel",
       "owner": null,
       "due": "2026-12-29",
       "status": "To-do",
