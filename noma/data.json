@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:05:59.257Z",
+  "generated_at": "2026-12-21T04:55:29.793Z",
   "tasks": [
     {
       "id": "1221577622767951",
@@ -55,7 +55,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-12-18T22:51:53.892Z",
+      "delivered_at": null,
       "size": "Medium (2-4 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221477009577201",
@@ -70,7 +70,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-12-18T22:51:52.173Z",
+      "delivered_at": null,
       "size": "Medium (2-4 hours)",
       "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221497453793549",
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221499449045097",
@@ -145,7 +145,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-12-17T19:42:51.361Z",
+      "delivered_at": null,
       "size": "Medium (2-4 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220910572914546",
@@ -160,7 +160,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-12-16T22:07:19.359Z",
+      "delivered_at": null,
       "size": "Small (1-2 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220909679801793",
@@ -169,7 +169,7 @@
     {
       "id": "1220704649595084",
       "name": "2027-03 APJ Security Days Tokyo (booth)",
-      "designer": "Juliana Dimon",
+      "designer": "Marcelo Miguel",
       "owner": null,
       "due": "2027-01-15",
       "status": "To-do",
