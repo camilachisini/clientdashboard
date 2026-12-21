@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:55:29.793Z",
+  "generated_at": "2026-12-21T21:19:54.314Z",
   "tasks": [
     {
       "id": "1221577622767951",
@@ -22,7 +22,7 @@
       "designer": "Juliana Dimon",
       "owner": null,
       "due": "2026-12-21",
-      "status": "To-do",
+      "status": "In progress",
       "priority": null,
       "completed": false,
       "delivered_at": null,
