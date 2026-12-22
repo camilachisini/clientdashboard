@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:46:34.383Z",
+  "generated_at": "2026-12-22T09:37:32.305Z",
   "tasks": [
     {
       "id": "1221577622767951",
@@ -160,7 +160,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": null,
+      "delivered_at": "2026-12-16T22:07:19.359Z",
       "size": "Small (1-2 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220909679801793",
