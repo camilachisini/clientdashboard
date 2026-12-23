@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-22T22:11:46.092Z",
+  "generated_at": "2026-12-23T02:30:25.262Z",
   "tasks": [
+    {
+      "id": "1221777015001471",
+      "name": "Urgent - Blog thumbnail: LogLurking (Noma Labs) · needed by Wed 12/23",
+      "designer": "Denise Mayer",
+      "owner": null,
+      "due": "2026-12-23",
+      "status": "Auto-created",
+      "priority": null,
+      "completed": false,
+      "delivered_at": null,
+      "size": null,
+      "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221775304699970",
+      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221777015001471",
+      "order": null
+    },
     {
       "id": "1221768133106019",
       "name": "Noma LinkedIn Campaign Banner",
