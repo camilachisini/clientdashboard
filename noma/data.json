@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T02:30:25.262Z",
+  "generated_at": "2026-12-23T16:30:23.241Z",
   "tasks": [
     {
       "id": "1221777015001471",
-      "name": "Urgent - Blog thumbnail: LogLurking (Noma Labs) · needed by Wed 12/23",
-      "designer": "Denise Mayer",
+      "name": "Urgent - Blog thumbnail: LogLurking (Noma Labs) · needed by Thu 12/24",
+      "designer": "Juliana Dimon",
       "owner": null,
       "due": "2026-12-23",
-      "status": "Auto-created",
-      "priority": null,
+      "status": "In progress",
+      "priority": "High",
       "completed": false,
       "delivered_at": null,
-      "size": null,
+      "size": "Small (1-2 hours)",
       "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221775304699970",
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221777015001471",
       "order": null
