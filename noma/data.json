@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:30:35.470Z",
+  "generated_at": "2026-12-24T01:49:19.486Z",
   "tasks": [
     {
       "id": "1221777015001471",
@@ -85,7 +85,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-12-21T23:07:10.849Z",
+      "delivered_at": null,
       "size": "Large (4-8 hours)",
       "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221532666319382?focus=true",
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221576234370005",
@@ -179,21 +179,6 @@
       "size": "Large (4-8 hours)",
       "client_link": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221256515790015",
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221256515790015",
-      "order": null
-    },
-    {
-      "id": "1221103522572021",
-      "name": "Generic 'we're hiring' posts for LI",
-      "designer": "Juliana Dimon",
-      "owner": null,
-      "due": "2026-12-09",
-      "status": "Complete",
-      "priority": null,
-      "completed": true,
-      "delivered_at": "2026-12-21T21:50:52.777Z",
-      "size": "Small (1-2 hours)",
-      "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221090251114345",
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221103522572021",
       "order": null
     },
     {
