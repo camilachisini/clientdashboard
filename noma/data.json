@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-28T05:41:10.154Z",
+  "generated_at": "2026-12-29T00:04:07.768Z",
   "tasks": [
+    {
+      "id": "1221888657834918",
+      "name": "Superbowl Happy Hour Sponsor Prospectus",
+      "designer": "Juliana Dimon",
+      "owner": null,
+      "due": "2026-12-30",
+      "status": "To-do",
+      "priority": null,
+      "completed": false,
+      "delivered_at": null,
+      "size": "Medium (2-4 hours)",
+      "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221886312615716",
+      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221888657834918",
+      "order": null
+    },
     {
       "id": "1221829598816534",
       "name": "Design Build",
@@ -141,7 +156,7 @@
       "name": "2027-03 APJ Gartner Sydney booth",
       "designer": "Marcelo Miguel",
       "owner": null,
-      "due": "2026-12-28",
+      "due": "2026-12-29",
       "status": "Internal review",
       "priority": null,
       "completed": false,
@@ -206,7 +221,7 @@
       "priority": null,
       "completed": false,
       "delivered_at": null,
-      "size": "Large (4-8 hours)",
+      "size": "Medium (2-4 hours)",
       "client_link": null,
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1220617014456727",
       "order": null
