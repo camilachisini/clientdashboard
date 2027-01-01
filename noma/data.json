@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:29:40.024Z",
+  "generated_at": "2027-01-01T00:17:33.509Z",
   "tasks": [
     {
       "id": "1221925456349721",
@@ -77,21 +77,6 @@
       "order": null
     },
     {
-      "id": "1221777015001471",
-      "name": "Urgent - Blog thumbnail: LogLurking (Noma Labs) · needed by Thu 12/24",
-      "designer": "Juliana Dimon",
-      "owner": null,
-      "due": "2026-12-23",
-      "status": "Complete",
-      "priority": "High",
-      "completed": true,
-      "delivered_at": "2026-12-29T19:43:12.511Z",
-      "size": "Small (1-2 hours)",
-      "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221775304699970",
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221777015001471",
-      "order": null
-    },
-    {
       "id": "1221768133106019",
       "name": "Noma LinkedIn Campaign Banner",
       "designer": "Caroline Delavi",
@@ -104,21 +89,6 @@
       "size": null,
       "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221766138296591",
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221768133106019",
-      "order": null
-    },
-    {
-      "id": "1221757876037200",
-      "name": "Design | AI Runtime Security | Generic Blog Thumbnail",
-      "designer": "Juliana Dimon",
-      "owner": null,
-      "due": "2026-12-23",
-      "status": "Complete",
-      "priority": "High",
-      "completed": true,
-      "delivered_at": "2026-12-29T19:43:18.003Z",
-      "size": null,
-      "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221756169093557",
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221757876037200",
       "order": null
     },
     {
@@ -182,21 +152,6 @@
       "order": null
     },
     {
-      "id": "1221499449045097",
-      "name": "Social: Rock Paper Scissors",
-      "designer": "Juliana Dimon",
-      "owner": null,
-      "due": "2026-12-18",
-      "status": "Complete",
-      "priority": null,
-      "completed": true,
-      "delivered_at": "2026-12-29T19:43:03.508Z",
-      "size": "Medium (2-4 hours)",
-      "client_link": "https://app.asana.com/1/1208484698263694/project/1214031502739506/task/1221497453793549",
-      "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221499449045097",
-      "order": null
-    },
-    {
       "id": "1221256515790015",
       "name": "2027-03 APJ Gartner Sydney booth",
       "designer": "Marcelo Miguel",
@@ -205,7 +160,7 @@
       "status": "Shared with client",
       "priority": null,
       "completed": false,
-      "delivered_at": "2026-12-29T19:42:29.633Z",
+      "delivered_at": null,
       "size": "Large (4-8 hours)",
       "client_link": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221256515790015",
       "asana_url": "https://app.asana.com/1/1211523527656234/project/1214040151426549/task/1221256515790015",
